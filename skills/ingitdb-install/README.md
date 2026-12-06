@@ -6,7 +6,7 @@ Install / reinstall / update the [`ingitdb`](https://github.com/ingitdb/ingitdb-
 
 This skill mirrors the install skill in sibling CLI-wrapper plugins:
 
-- [SpecScore plugin](https://github.com/synchestra-io/ai-plugin-specscore)
+- [SpecsCore plugin](https://github.com/synchestra-io/ai-plugin-specscore)
 - [Synchestra plugin](https://github.com/synchestra-io/ai-plugin-synchestra)
 - [DataTug plugin](https://github.com/datatug/datatug-ai-skills)
 
